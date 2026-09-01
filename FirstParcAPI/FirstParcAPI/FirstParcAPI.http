@@ -1,0 +1,6 @@
+@FirstParcAPI_HostAddress = http://localhost:5187
+
+GET {{FirstParcAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
